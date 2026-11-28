@@ -1,0 +1,11 @@
+/* FloodTwin 3D · reset, chữ cơ bản */
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--ft-bg);color:var(--ft-text);font:400 14px/20px var(--ft-font);min-height:100vh;display:flex;flex-direction:column;-webkit-font-smoothing:antialiased}
+body.ft-app{height:100vh;overflow:hidden}
+a{color:var(--ft-accent)}a:hover{color:var(--ft-accent-hover)}
+button,select,input{font-family:inherit}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--ft-mono)}
+:focus-visible{outline:2px solid var(--ft-accent);outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}

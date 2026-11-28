@@ -1,0 +1,40 @@
+/* FloodTwin 3D v2 · nút "Hướng dẫn sử dụng" + tour từng mục
+ * Thiết kế: design/2026-11-16-huongdan/ · Kế hoạch: docs/2026-11-16-huong-dan-su-dung-plan.md · Logic: scripts/core/guide.js */
+
+/* ---------- nút trên header (bên trái chip tài khoản) ---------- */
+.ft-guide{position:relative;flex:none;width:40px;height:40px;padding:0;border:0;border-radius:10px;background:transparent;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ft-guide[hidden]{display:none}
+.ft-guide svg{display:block}
+.ft-guide:hover{background:rgba(255,255,255,.16)}
+.ft-guide[aria-expanded="true"]{background:var(--ft-header-chip)}
+.ft-guide:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ft-guide:hover::after,.ft-guide:focus-visible::after{content:"Hướng dẫn sử dụng";position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);white-space:nowrap;background:#1E2A35;color:#fff;font:500 12px/16px var(--ft-font);padding:6px 10px;border-radius:6px;box-shadow:0 4px 12px rgba(0,0,0,.18);z-index:40;pointer-events:none}
+.ft-guide[aria-expanded="true"]::after{display:none}
+
+/* ---------- lớp tour ---------- */
+.ft-guide-layer{position:fixed;inset:0;z-index:1000}
+.ft-guide-layer[hidden]{display:none}
+.ft-guide-catch{position:absolute;inset:0}
+.ft-guide-spot{position:fixed;left:0;top:0;width:0;height:0;border-radius:16px;box-shadow:0 0 0 3px #fff,0 0 0 9999px rgba(11,22,32,.58);pointer-events:none;transition:left .25s ease,top .25s ease,width .25s ease,height .25s ease}
+.ft-guide-box{position:fixed;left:16px;top:16px;width:360px;max-width:calc(100vw - 32px);box-sizing:border-box;background:var(--ft-surface);color:var(--ft-text);border-radius:14px;box-shadow:0 12px 32px rgba(11,22,32,.28);padding:16px 18px;display:flex;flex-direction:column;gap:10px;transition:left .25s ease,top .25s ease;font-family:var(--ft-font)}
+.ft-guide-box:focus{outline:none}
+.ft-guide-box .hd{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.ft-guide-box .chip{display:inline-flex;align-items:center;gap:6px;padding:3px 10px;border-radius:999px;background:var(--ft-tint);color:var(--ft-tint-ink);font-size:12px;font-weight:700}
+.ft-guide-box .x{width:32px;height:32px;padding:0;border:0;border-radius:8px;background:transparent;color:var(--ft-muted);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ft-guide-box .x:hover{background:var(--ft-tint);color:var(--ft-text)}
+.ft-guide-box h2{margin:0;font-size:17px;line-height:24px;font-weight:700;color:var(--ft-strong)}
+.ft-guide-box p{margin:0;font-size:14px;line-height:22px}
+.ft-guide-box .ft{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:4px}
+.ft-guide-box .dots{display:flex;align-items:center;gap:5px}
+.ft-guide-box .dots span{width:8px;height:8px;border-radius:4px;background:var(--ft-line-2);transition:width .25s ease}
+.ft-guide-box .dots span.on{width:18px;background:var(--ft-accent)}
+.ft-guide-box .acts{display:flex;gap:8px}
+.ft-guide-box .acts .btn{height:40px;padding:0 16px}
+.ft-guide-box .acts .btn[hidden]{display:none}
+
+@media (prefers-reduced-motion:reduce){
+  .ft-guide-spot,.ft-guide-box,.ft-guide-box .dots span{transition:none}
+}
+@media (max-width:640px){
+  .ft-guide-box{left:16px!important;right:16px;top:auto!important;bottom:16px;width:auto}
+}

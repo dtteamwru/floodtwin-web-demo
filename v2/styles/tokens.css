@@ -1,0 +1,58 @@
+/* FloodTwin 3D · giao diện theo Color Guide (bản chốt 02) */
+:root{
+  --ft-header:#1C6EA4; --ft-header-chip:#134E78;
+  --ft-bg:#F5F8FB; --ft-surface:#FFFFFF; --ft-surface-2:#F5F8FB;
+  --ft-border:#DCE5EC; --ft-border-soft:#EEF2F5;
+  --ft-text:#1E2A35; --ft-muted:#5F6E7C; --ft-strong:#0B3954;
+  --ft-accent:#1C6EA4; --ft-accent-hover:#134E78; --ft-on-accent:#FFFFFF;
+  --ft-tint:#E3F2FA; --ft-tint-ink:#134E78;
+  --ft-crimson:#D32F2F; --ft-grid:#E7EDF2; --ft-axis:#B9C8D4;
+  --ft-map-bg:#ECEFF2; --ft-ph:#B9C8D4; --ft-ph-bg:#EEF3F7;
+  --ft-float:rgba(255,255,255,.97); --ft-shadow:0 6px 18px rgba(11,57,84,.10);
+  --ft-bl:#B8862E;
+  /* trung tính của thiết kế v2 (design/2026-11-12) */
+  --ft-accent-strong:#134E78; --ft-accent-soft:#E3F2FA;
+  --ft-line:#DCE5EC; --ft-line-2:#B9C8D4;
+  --ft-surface-3:#EEF3F7; --ft-muted-2:#4F5E6B;
+  --ft-hero:#DCE7EF;
+  --ft-hero-fade:linear-gradient(90deg,rgba(245,248,251,.92) 0%,rgba(245,248,251,.82) 45%,rgba(245,248,251,.35) 100%);
+  --ft-glass:rgba(255,255,255,.88);
+  /* cấp cảnh báo: màu đặc · nền nhạt · chữ */
+  --lv0:#2E9E6B; --lv0-bg:#E3F5EC; --lv0-ink:#0E4A30;
+  --lv1:#F2C230; --lv1-bg:#FDF6D8; --lv1-ink:#4A3A00;
+  --lv2:#F08A24; --lv2-bg:#FDEBD8; --lv2-ink:#5C2E00;
+  --lv3:#D32F2F; --lv3-bg:#FCE8E8; --lv3-ink:#7A1414;
+  --lv4:#8E1F5E; --lv4-bg:#F3E1EC; --lv4-ink:#4A0C2F;
+  --lvx:#8A94A0; --lvx-bg:#EEF0F2; --lvx-ink:#33393F;
+  /* độ sâu ngập (CLAUDE.md §4.2) và rủi ro 5 cấp — giữ nguyên ở giao diện tối */
+  --d1:#BFDDF0; --d2:#7FB8DD; --d3:#1C6EA4; --d4:#0B3954;
+  --rk1:#2E9E6B; --rk2:#F2C230; --rk3:#F08A24; --rk4:#D32F2F; --rk5:#8E1F5E;
+  --ft-pdf:#D32F2F; --ft-xls:#1F7A4D;
+  --ft-font:Montserrat,'Segoe UI',system-ui,sans-serif;
+  --ft-mono:'JetBrains Mono',ui-monospace,Consolas,monospace;
+  color-scheme:light;
+}
+html[data-theme="dark"]{
+  --ft-header:#0B3954; --ft-header-chip:#134E78;
+  --ft-bg:#0B1620; --ft-surface:#122231; --ft-surface-2:#182C3E;
+  --ft-border:#2A4157; --ft-border-soft:#1E3346;
+  --ft-text:#E6EEF4; --ft-muted:#A7B7C6; --ft-strong:#E6EEF4;
+  --ft-accent:#5AAEE0; --ft-accent-hover:#8CC8EC; --ft-on-accent:#06202F;
+  --ft-tint:#16324A; --ft-tint-ink:#9FD3F2;
+  --ft-grid:#22384A; --ft-axis:#3A5269;
+  --ft-map-bg:#0F1E2A; --ft-ph:#3A5269; --ft-ph-bg:#182C3E;
+  --ft-float:rgba(18,34,49,.97); --ft-shadow:0 6px 18px rgba(0,0,0,.35);
+  --ft-accent-strong:#8CC8EC; --ft-accent-soft:#16324A;
+  --ft-line:#2A4157; --ft-line-2:#3A5269;
+  --ft-surface-3:#182C3E; --ft-muted-2:#B5C3D0;
+  --ft-hero:#0F1E2A;
+  --ft-hero-fade:linear-gradient(90deg,rgba(11,22,32,.94) 0%,rgba(11,22,32,.85) 45%,rgba(11,22,32,.45) 100%);
+  --ft-glass:rgba(18,34,49,.88);
+  --lv0-bg:#12352A; --lv0-ink:#8EE0B6;
+  --lv1-bg:#3A3110; --lv1-ink:#F6D86A;
+  --lv2-bg:#3E2610; --lv2-ink:#FFB877;
+  --lv3-bg:#431A1C; --lv3-ink:#FF9C9C;
+  --lv4-bg:#3A1630; --lv4-ink:#F2A6D0;
+  --lvx-bg:#262D35; --lvx-ink:#C3CBD4;
+  color-scheme:dark;
+}

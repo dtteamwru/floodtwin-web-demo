@@ -1,0 +1,54 @@
+/* Mục Tổng Quan · từ design/2026-11-12/TongQuan.dc.html · mọi selector bắt đầu bằng [data-view="overview"] */
+[data-view="overview"] .ov-hero{flex-shrink:0;position:relative;width:100%;min-height:620px;overflow:hidden;background:var(--ft-hero);display:flex}
+[data-view="overview"] .ov-hero-media{position:absolute;inset:0;background:var(--ft-hero)}
+[data-view="overview"] .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+[data-view="overview"] .hero-overlay{position:absolute;inset:0;background:var(--ft-hero-fade)}
+[data-view="overview"] .ov-hero-in{position:relative;width:100%;max-width:1280px;margin:0 auto;padding:48px 32px;display:flex;flex-direction:column;justify-content:center}
+[data-view="overview"] .ov-hero-text{width:100%;max-width:900px;display:flex;flex-direction:column;gap:18px}
+[data-view="overview"] .ov-eyebrow{font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--ft-accent)}
+[data-view="overview"] h1{margin:0;font-size:34px;line-height:44px;font-weight:700;color:var(--ft-strong)}
+[data-view="overview"] .ov-lead{margin:0;font-size:15.5px;line-height:26px;color:var(--ft-text)}
+[data-view="overview"] .ov-note{margin:0;display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:22px;font-weight:600;color:var(--ft-accent-strong)}
+[data-view="overview"] .ov-note svg{flex:none;margin-top:2px}
+[data-view="overview"] .ov-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+[data-view="overview"] .ov-stat{background:var(--ft-glass);border:1px solid var(--ft-line);border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:2px}
+[data-view="overview"] .ov-stat b{font-size:26px;line-height:32px;font-weight:700;color:var(--ft-strong);font-variant-numeric:tabular-nums}
+[data-view="overview"] .ov-stat span{font-size:12px;line-height:16px;color:var(--ft-muted)}
+[data-view="overview"] .ov-facts{margin:0;display:flex;flex-wrap:wrap;gap:0 28px;border-top:1px solid var(--ft-line-2)}
+[data-view="overview"] .ov-facts>div{flex:1 1 auto;padding:12px 0;border-bottom:1px solid var(--ft-line-2);display:flex;flex-direction:column;gap:2px}
+[data-view="overview"] .ov-facts dt{font-size:12px;color:var(--ft-muted-2)}
+[data-view="overview"] .ov-facts dd{margin:0;font-size:14px;font-weight:600;white-space:nowrap}
+
+[data-view="overview"] .ov-main{flex-shrink:0;width:100%;max-width:1280px;margin:0 auto;padding:48px 32px 56px;display:flex;flex-direction:column;gap:56px}
+[data-view="overview"] .ov-block{display:flex;flex-direction:column;gap:20px}
+[data-view="overview"] .ov-head{display:flex;flex-direction:column;gap:6px}
+[data-view="overview"] h2{margin:0;font-size:24px;line-height:32px;font-weight:700;color:var(--ft-strong)}
+[data-view="overview"] .ov-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+[data-view="overview"] .ov-card{background:var(--ft-surface);border:1px solid var(--ft-line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+[data-view="overview"] .ov-img{aspect-ratio:16/10;background:var(--ft-surface-3);border-bottom:1px solid var(--ft-line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--ft-muted);font-size:12px}
+[data-view="overview"] .ov-vid{overflow:hidden;display:block}
+[data-view="overview"] .ov-demo{width:100%;height:100%;object-fit:cover;display:block}
+[data-view="overview"] .ov-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+[data-view="overview"] .ov-num{display:flex;align-items:center;gap:10px}
+[data-view="overview"] .ov-num .n{width:28px;height:28px;border-radius:50%;background:var(--ft-accent-soft);color:var(--ft-accent-strong);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
+[data-view="overview"] .ov-tag{font-size:12px;font-weight:700;letter-spacing:.5px;color:var(--ft-crimson)}
+[data-view="overview"] h3{margin:0;font-size:17px;line-height:24px;font-weight:700;color:var(--ft-strong)}
+[data-view="overview"] .ov-body p{margin:0;font-size:13px;line-height:20px;color:var(--ft-text)}
+[data-view="overview"] .ov-body ul{margin:0;padding-left:18px;font-size:12.5px;line-height:19px;color:var(--ft-muted)}
+[data-view="overview"] .ov-go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:36px;font-size:13.5px;font-weight:600;text-decoration:none}
+[data-view="overview"] .ov-partners{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+[data-view="overview"] .ov-partner{background:var(--ft-surface);border:1px solid var(--ft-line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:14px}
+[data-view="overview"] .ov-partner .logo{height:72px;display:flex;align-items:center}
+[data-view="overview"] .ov-partner .logo img{height:60px;max-width:100%;object-fit:contain;display:block}
+[data-view="overview"] .ov-partner .who{display:flex;flex-direction:column;gap:4px}
+[data-view="overview"] .ov-partner .who b{font-size:16px;color:var(--ft-strong)}
+[data-view="overview"] .ov-partner .who span{font-size:13px;line-height:20px;color:var(--ft-muted)}
+html[data-theme="dark"] [data-view="overview"] .ov-partner .logo img{background:#fff;border-radius:6px;padding:4px}
+
+@media (max-width:640px){
+  [data-view="overview"] .ov-hero{min-height:0}
+  [data-view="overview"] .ov-hero-in{padding:32px 16px}
+  [data-view="overview"] h1{font-size:24px;line-height:32px}
+  [data-view="overview"] .ov-facts dd{white-space:normal}
+  [data-view="overview"] .ov-main{padding:32px 16px 40px;gap:40px}
+}
